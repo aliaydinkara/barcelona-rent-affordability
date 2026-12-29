@@ -1,0 +1,147 @@
+"Any","Codi_districte","Nom_districte","Codi_barri","Nom_barri","Taxa_mil_hab","Nombre"
+2018,1,"Ciutat Vella",1,"el Raval","Barri de baixa taxa per mil habitants",100.451563431882
+2018,1,"Ciutat Vella",2,"el Barri Gòtic","Barri de baixa taxa per mil habitants",106.568645030184
+2018,1,"Ciutat Vella",3,"la Barceloneta","Barri de baixa taxa per mil habitants",84.2662324445349
+2018,1,"Ciutat Vella",4,"Sant Pere, Santa Caterina i la Ribera","Barri de baixa taxa per mil habitants",74.9013275923932
+2018,2,"Eixample",5,"el Fort Pienc","Barri de baixa taxa per mil habitants",53.7247039659169
+2018,2,"Eixample",6,"la Sagrada Família","Barri de baixa taxa per mil habitants",52.0307782214863
+2018,2,"Eixample",7,"la Dreta de l'Eixample","Barri de baixa taxa per mil habitants",53.234827038597
+2018,2,"Eixample",8,"l'Antiga Esquerra de l'Eixample","Barri de baixa taxa per mil habitants",49.4678707720022
+2018,2,"Eixample",9,"la Nova Esquerra de l'Eixample","Barri de baixa taxa per mil habitants",51.8405914767918
+2018,2,"Eixample",10,"Sant Antoni","Barri de baixa taxa per mil habitants",56.5502756629037
+2018,3,"Sants-Montjuïc",11,"el Poble Sec","Barri de baixa taxa per mil habitants",73.4311740890688
+2018,3,"Sants-Montjuïc",12,"la Marina del Prat Vermell","Barri de baixa taxa per mil habitants",40.587219343696
+2018,3,"Sants-Montjuïc",13,"la Marina de Port","Barri de baixa taxa per mil habitants",44.7488584474886
+2018,3,"Sants-Montjuïc",14,"la Font de la Guatlla","Barri de baixa taxa per mil habitants",52.7240773286468
+2018,3,"Sants-Montjuïc",15,"Hostafrancs","Barri de baixa taxa per mil habitants",67.2961913755115
+2018,3,"Sants-Montjuïc",16,"la Bordeta","Barri de baixa taxa per mil habitants",61.5302585977073
+2018,3,"Sants-Montjuïc",17,"Sants - Badal","Barri de baixa taxa per mil habitants",52.0045148614188
+2018,3,"Sants-Montjuïc",18,"Sants","Barri de baixa taxa per mil habitants",58.2576162479957
+2018,4,"Les Corts",19,"les Corts","Barri de baixa taxa per mil habitants",47.323624806809
+2018,4,"Les Corts",20,"la Maternitat i Sant Ramon","Barri de baixa taxa per mil habitants",41.2055667337357
+2018,4,"Les Corts",21,"Pedralbes","Barri de baixa taxa per mil habitants",46.5719063545151
+2018,5,"Sarrià-Sant Gervasi",22,"Vallvidrera, el Tibidabo i les Planes","Barri de baixa taxa per mil habitants",54.0655598126863
+2018,5,"Sarrià-Sant Gervasi",23,"Sarrià","Barri de baixa taxa per mil habitants",56.4164164164164
+2018,5,"Sarrià-Sant Gervasi",24,"les Tres Torres","Barri de baixa taxa per mil habitants",52.4735830931796
+2018,5,"Sarrià-Sant Gervasi",25,"Sant Gervasi - la Bonanova","Barri de baixa taxa per mil habitants",57.170655769605
+2018,5,"Sarrià-Sant Gervasi",26,"Sant Gervasi - Galvany","Barri de baixa taxa per mil habitants",48.2413749632307
+2018,5,"Sarrià-Sant Gervasi",27,"el Putxet i el Farró","Barri de baixa taxa per mil habitants",54.0109852851427
+2018,6,"Gràcia",28,"Vallcarca i els Penitents","Barri de baixa taxa per mil habitants",53.5658085226915
+2018,6,"Gràcia",29,"el Coll","Barri de baixa taxa per mil habitants",52.7803958529689
+2018,6,"Gràcia",30,"la Salut","Barri de baixa taxa per mil habitants",56.0096881622767
+2018,6,"Gràcia",31,"la Vila de Gràcia","Barri de baixa taxa per mil habitants",57.5107982722764
+2018,6,"Gràcia",32,"el Camp d'en Grassot i Gràcia Nova","Barri de baixa taxa per mil habitants",49.5779060659685
+2018,7,"Horta-Guinardó",33,"el Baix Guinardó","Barri de baixa taxa per mil habitants",58.7891765621958
+2018,7,"Horta-Guinardó",34,"Can Baró","Barri de baixa taxa per mil habitants",62.6865671641791
+2018,7,"Horta-Guinardó",35,"el Guinardó","Barri de baixa taxa per mil habitants",56.3702151971053
+2018,7,"Horta-Guinardó",36,"la Font d'en Fargues","Barri de baixa taxa per mil habitants",45.8112407211029
+2018,7,"Horta-Guinardó",37,"el Carmel","Barri de baixa taxa per mil habitants",57.7874405268299
+2018,7,"Horta-Guinardó",38,"la Teixonera","Barri de baixa taxa per mil habitants",54.9810410203378
+2018,7,"Horta-Guinardó",39,"Sant Genís dels Agudells","Barri de baixa taxa per mil habitants",58.5470085470085
+2018,7,"Horta-Guinardó",40,"Montbau","Barri de baixa taxa per mil habitants",67.5063963786656
+2018,7,"Horta-Guinardó",41,"la Vall d'Hebron","Barri de baixa taxa per mil habitants",38.2065596650384
+2018,7,"Horta-Guinardó",42,"la Clota","Barri de baixa taxa per mil habitants",55.3846153846154
+2018,7,"Horta-Guinardó",43,"Horta","Barri de baixa taxa per mil habitants",58.0305463236118
+2018,8,"Nou Barris",44,"Vilapicina i la Torre Llobeta","Barri de baixa taxa per mil habitants",55.6054512085595
+2018,8,"Nou Barris",45,"Porta","Barri de baixa taxa per mil habitants",65.5750579180901
+2018,8,"Nou Barris",46,"el Turó de la Peira","Barri de baixa taxa per mil habitants",74.2504182215931
+2018,8,"Nou Barris",47,"Can Peguera","Barri de baixa taxa per mil habitants",40.1234567901235
+2018,8,"Nou Barris",48,"la Guineueta","Barri de baixa taxa per mil habitants",49.1781808656931
+2018,8,"Nou Barris",49,"Canyelles","Barri de baixa taxa per mil habitants",30.6730629451955
+2018,8,"Nou Barris",50,"les Roquetes","Barri de baixa taxa per mil habitants",73.5153713958373
+2018,8,"Nou Barris",51,"Verdun","Barri de baixa taxa per mil habitants",67.4456083803384
+2018,8,"Nou Barris",52,"la Prosperitat","Barri de baixa taxa per mil habitants",55.461233729485
+2018,8,"Nou Barris",53,"la Trinitat Nova","Barri de baixa taxa per mil habitants",77.1848625102096
+2018,8,"Nou Barris",54,"Torre Baró","Barri de baixa taxa per mil habitants",52.4305555555556
+2018,8,"Nou Barris",55,"Ciutat Meridiana","Barri de baixa taxa per mil habitants",82.5219775025995
+2018,8,"Nou Barris",56,"Vallbona","Barri de baixa taxa per mil habitants",46.395431834404
+2018,9,"Sant Andreu",57,"la Trinitat Vella","Barri de baixa taxa per mil habitants",74.6179202876835
+2018,9,"Sant Andreu",58,"Baró de Viver","Barri de baixa taxa per mil habitants",55.6872037914692
+2018,9,"Sant Andreu",59,"el Bon Pastor","Barri de baixa taxa per mil habitants",64.488188976378
+2018,9,"Sant Andreu",60,"Sant Andreu","Barri de baixa taxa per mil habitants",47.940087922017
+2018,9,"Sant Andreu",61,"la Sagrera","Barri de baixa taxa per mil habitants",46.9782571477487
+2018,9,"Sant Andreu",62,"el Congrés i els Indians","Barri de baixa taxa per mil habitants",63.6299435028249
+2018,9,"Sant Andreu",63,"Navas","Barri de baixa taxa per mil habitants",48.4302088524442
+2018,10,"Sant Martí",64,"el Camp de l'Arpa del Clot","Barri de baixa taxa per mil habitants",57.6278290025147
+2018,10,"Sant Martí",65,"el Clot","Barri de baixa taxa per mil habitants",46.8384943445207
+2018,10,"Sant Martí",66,"el Parc i la Llacuna del Poblenou","Barri de baixa taxa per mil habitants",52.183033958306
+2018,10,"Sant Martí",67,"la Vila Olímpica del Poblenou","Barri de baixa taxa per mil habitants",41.0145709660011
+2018,10,"Sant Martí",68,"el Poblenou","Barri de baixa taxa per mil habitants",52.0624039711618
+2018,10,"Sant Martí",69,"Diagonal Mar i el Front Marítim del Poblenou","Barri de baixa taxa per mil habitants",47.3699720053043
+2018,10,"Sant Martí",70,"el Besòs i el Maresme","Barri de baixa taxa per mil habitants",73.530658977186
+2018,10,"Sant Martí",71,"Provençals del Poblenou","Barri de baixa taxa per mil habitants",54.933281386968
+2018,10,"Sant Martí",72,"Sant Martí de Provençals","Barri de baixa taxa per mil habitants",45.5506438593119
+2018,10,"Sant Martí",73,"la Verneda i la Pau","Barri de baixa taxa per mil habitants",42.468088066502
+2018,1,"Ciutat Vella",1,"el Raval","Barri d'alta taxa per mil habitants",127.694470477976
+2018,1,"Ciutat Vella",2,"el Barri Gòtic","Barri d'alta taxa per mil habitants",107.046799354492
+2018,1,"Ciutat Vella",3,"la Barceloneta","Barri d'alta taxa per mil habitants",94.443313657643
+2018,1,"Ciutat Vella",4,"Sant Pere, Santa Caterina i la Ribera","Barri d'alta taxa per mil habitants",92.3035522066738
+2018,2,"Eixample",5,"el Fort Pienc","Barri d'alta taxa per mil habitants",58.1103940855836
+2018,2,"Eixample",6,"la Sagrada Família","Barri d'alta taxa per mil habitants",61.5564429726308
+2018,2,"Eixample",7,"la Dreta de l'Eixample","Barri d'alta taxa per mil habitants",64.6505097930907
+2018,2,"Eixample",8,"l'Antiga Esquerra de l'Eixample","Barri d'alta taxa per mil habitants",61.6748441536893
+2018,2,"Eixample",9,"la Nova Esquerra de l'Eixample","Barri d'alta taxa per mil habitants",56.8329043514312
+2018,2,"Eixample",10,"Sant Antoni","Barri d'alta taxa per mil habitants",63.8225255972696
+2018,3,"Sants-Montjuïc",11,"el Poble Sec","Barri d'alta taxa per mil habitants",77.4038461538462
+2018,3,"Sants-Montjuïc",12,"la Marina del Prat Vermell","Barri d'alta taxa per mil habitants",32.8151986183074
+2018,3,"Sants-Montjuïc",13,"la Marina de Port","Barri d'alta taxa per mil habitants",41.5198956294847
+2018,3,"Sants-Montjuïc",14,"la Font de la Guatlla","Barri d'alta taxa per mil habitants",53.7004491310291
+2018,3,"Sants-Montjuïc",15,"Hostafrancs","Barri d'alta taxa per mil habitants",69.2477179729304
+2018,3,"Sants-Montjuïc",16,"la Bordeta","Barri d'alta taxa per mil habitants",40.2559317515329
+2018,3,"Sants-Montjuïc",17,"Sants - Badal","Barri d'alta taxa per mil habitants",45.9010910915096
+2018,3,"Sants-Montjuïc",18,"Sants","Barri d'alta taxa per mil habitants",55.3666002623779
+2018,4,"Les Corts",19,"les Corts","Barri d'alta taxa per mil habitants",44.2108012799582
+2018,4,"Les Corts",20,"la Maternitat i Sant Ramon","Barri d'alta taxa per mil habitants",40.2414486921529
+2018,4,"Les Corts",21,"Pedralbes","Barri d'alta taxa per mil habitants",52.0066889632107
+2018,5,"Sarrià-Sant Gervasi",22,"Vallvidrera, el Tibidabo i les Planes","Barri d'alta taxa per mil habitants",44.0613026819923
+2018,5,"Sarrià-Sant Gervasi",23,"Sarrià","Barri d'alta taxa per mil habitants",56.0560560560561
+2018,5,"Sarrià-Sant Gervasi",24,"les Tres Torres","Barri d'alta taxa per mil habitants",49.411623439001
+2018,5,"Sarrià-Sant Gervasi",25,"Sant Gervasi - la Bonanova","Barri d'alta taxa per mil habitants",54.0572095738471
+2018,5,"Sarrià-Sant Gervasi",26,"Sant Gervasi - Galvany","Barri d'alta taxa per mil habitants",50.3004580409295
+2018,5,"Sarrià-Sant Gervasi",27,"el Putxet i el Farró","Barri d'alta taxa per mil habitants",55.2654777242829
+2018,6,"Gràcia",28,"Vallcarca i els Penitents","Barri d'alta taxa per mil habitants",46.8307421161956
+2018,6,"Gràcia",29,"el Coll","Barri d'alta taxa per mil habitants",51.4339571832503
+2018,6,"Gràcia",30,"la Salut","Barri d'alta taxa per mil habitants",53.8147138964578
+2018,6,"Gràcia",31,"la Vila de Gràcia","Barri d'alta taxa per mil habitants",64.0497520396736
+2018,6,"Gràcia",32,"el Camp d'en Grassot i Gràcia Nova","Barri d'alta taxa per mil habitants",52.9720634736445
+2018,7,"Horta-Guinardó",33,"el Baix Guinardó","Barri d'alta taxa per mil habitants",52.7934592174421
+2018,7,"Horta-Guinardó",34,"Can Baró","Barri d'alta taxa per mil habitants",49.9723604201216
+2018,7,"Horta-Guinardó",35,"el Guinardó","Barri d'alta taxa per mil habitants",53.5136164540088
+2018,7,"Horta-Guinardó",36,"la Font d'en Fargues","Barri d'alta taxa per mil habitants",42.9480381760339
+2018,7,"Horta-Guinardó",37,"el Carmel","Barri d'alta taxa per mil habitants",53.0926048460787
+2018,7,"Horta-Guinardó",38,"la Teixonera","Barri d'alta taxa per mil habitants",49.2933471216822
+2018,7,"Horta-Guinardó",39,"Sant Genís dels Agudells","Barri d'alta taxa per mil habitants",43.3048433048433
+2018,7,"Horta-Guinardó",40,"Montbau","Barri d'alta taxa per mil habitants",47.6284196024405
+2018,7,"Horta-Guinardó",41,"la Vall d'Hebron","Barri d'alta taxa per mil habitants",33.8450802512212
+2018,7,"Horta-Guinardó",42,"la Clota","Barri d'alta taxa per mil habitants",46.1538461538462
+2018,7,"Horta-Guinardó",43,"Horta","Barri d'alta taxa per mil habitants",49.0682997871466
+2018,8,"Nou Barris",44,"Vilapicina i la Torre Llobeta","Barri d'alta taxa per mil habitants",54.2777929634113
+2018,8,"Nou Barris",45,"Porta","Barri d'alta taxa per mil habitants",59.3316841402599
+2018,8,"Nou Barris",46,"el Turó de la Peira","Barri d'alta taxa per mil habitants",66.0790117102046
+2018,8,"Nou Barris",47,"Can Peguera","Barri d'alta taxa per mil habitants",34.3915343915344
+2018,8,"Nou Barris",48,"la Guineueta","Barri d'alta taxa per mil habitants",40.7307969353677
+2018,8,"Nou Barris",49,"Canyelles","Barri d'alta taxa per mil habitants",28.2017735135921
+2018,8,"Nou Barris",50,"les Roquetes","Barri d'alta taxa per mil habitants",66.0683597479473
+2018,8,"Nou Barris",51,"Verdun","Barri d'alta taxa per mil habitants",63.6583400483481
+2018,8,"Nou Barris",52,"la Prosperitat","Barri d'alta taxa per mil habitants",54.8575740426335
+2018,8,"Nou Barris",53,"la Trinitat Nova","Barri d'alta taxa per mil habitants",60.0326708412742
+2018,8,"Nou Barris",54,"Torre Baró","Barri d'alta taxa per mil habitants",36.1111111111111
+2018,8,"Nou Barris",55,"Ciutat Meridiana","Barri d'alta taxa per mil habitants",73.6364495699026
+2018,8,"Nou Barris",56,"Vallbona","Barri d'alta taxa per mil habitants",40.6852248394004
+2018,9,"Sant Andreu",57,"la Trinitat Vella","Barri d'alta taxa per mil habitants",67.2260513435221
+2018,9,"Sant Andreu",58,"Baró de Viver","Barri d'alta taxa per mil habitants",31.5955766192733
+2018,9,"Sant Andreu",59,"el Bon Pastor","Barri d'alta taxa per mil habitants",53.8582677165354
+2018,9,"Sant Andreu",60,"Sant Andreu","Barri d'alta taxa per mil habitants",44.1347674236764
+2018,9,"Sant Andreu",61,"la Sagrera","Barri d'alta taxa per mil habitants",45.4031843862352
+2018,9,"Sant Andreu",62,"el Congrés i els Indians","Barri d'alta taxa per mil habitants",48.5875706214689
+2018,9,"Sant Andreu",63,"Navas","Barri d'alta taxa per mil habitants",44.1263081592896
+2018,10,"Sant Martí",64,"el Camp de l'Arpa del Clot","Barri d'alta taxa per mil habitants",57.2611064543168
+2018,10,"Sant Martí",65,"el Clot","Barri d'alta taxa per mil habitants",48.5073243092898
+2018,10,"Sant Martí",66,"el Parc i la Llacuna del Poblenou","Barri d'alta taxa per mil habitants",49.2985446440278
+2018,10,"Sant Martí",67,"la Vila Olímpica del Poblenou","Barri d'alta taxa per mil habitants",49.9730167296276
+2018,10,"Sant Martí",68,"el Poblenou","Barri d'alta taxa per mil habitants",49.8463538588819
+2018,10,"Sant Martí",69,"Diagonal Mar i el Front Marítim del Poblenou","Barri d'alta taxa per mil habitants",45.1598644467364
+2018,10,"Sant Martí",70,"el Besòs i el Maresme","Barri d'alta taxa per mil habitants",64.074293953015
+2018,10,"Sant Martí",71,"Provençals del Poblenou","Barri d'alta taxa per mil habitants",39.3980714911853
+2018,10,"Sant Martí",72,"Sant Martí de Provençals","Barri d'alta taxa per mil habitants",41.3991927734
+2018,10,"Sant Martí",73,"la Verneda i la Pau","Barri d'alta taxa per mil habitants",40.9029251156482
